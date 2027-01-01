@@ -54,3 +54,9 @@
 四個正式社群網址已加入聯絡頁與全站頁尾，含可點擊原圖示；同時更新 config.js、Organization.sameAs、相關待更新說明及 sitemap。城市出發的文案已改為全球視野的表述。
 
 本次檢查通過：16 頁共 64 個頁尾社群入口、聯絡頁 4 個正式社群入口及 16 頁 Organization.sameAs 均與提供網址一致。四張社群圖示的位元組雜湊與原始上傳檔案一致，瀏覽器確認全部載入。手機版 clientWidth 與 scrollWidth 均為 375 px，沒有水平溢出。40 題 FAQ 與 6 篇逾 1,000 字正文仍完整保留。
+
+## 官網與客服信箱更新
+
+已將 https://capitaljolt.com/ 與 service@capitaljolt.com 加入聯絡頁及全站頁尾，HTML 直接使用實際網址與 mailto 連結。Organization.url、email、contactPoint 及 config.js 內容一致，原有社群與丹佛地址保留。
+
+本次靜態檢查：16頁共17個官網連結、17個客服信箱連結及16組企業聯絡結構化資料均正確；主要聯絡資訊的待更新提示已移除，JavaScript語法與設定值核對通過。
