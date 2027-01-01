@@ -25,7 +25,7 @@
 
 ## 圖片：原檔名與放置位置
 
-這次實際收到的是圖片清單截圖，沒有收到 19 張獨立圖片原檔。因此，壓縮包不會用截圖裁切或其他照片冒充原圖。所有圖片位置與原檔名已寫好；請把下表檔案上傳到 `assets/images/`，即可自動顯示。缺圖時會以品牌色幾何備援維持版面。
+企業場景及公司 Logo 部分仍以圖片清單截圖配置，尚未收到原先 19 張獨立原圖。2027年1月1日提供的四張社群圖示已直接納入壓縮包。因此，壓縮包不會用截圖裁切或其他照片冒充原圖。所有圖片位置與原檔名已寫好；請把下表檔案上傳到 `assets/images/`，即可自動顯示。缺圖時會以品牌色幾何備援維持版面。
 
 圖片使用自然寬高比例。海報完整顯示、不裁掉文字；照片不做固定比例裁切。因未取得原圖尺寸，沒有捏造圖片的像素大小與寬高比。上傳後可依實際原檔再作局部留白微調。
 
@@ -68,7 +68,7 @@
 
 ## FAQ：精選 40 題，完整保留回答
 
-依最後確認的 30–40 題需求，使用原檔中的 40 題，沒有另外編造或縮短所選題目的回答。前台連續編號 01–40；`content/faq-selected.json` 保留原檔題號，方便核對。
+依最後確認的 30–40 題需求，使用原檔中的 40 題，所選題目的回答完整保留；其中總部與所在地相關題目依本次確認的正確資訊修訂。前台連續編號 01–40；`content/faq-selected.json` 保留原檔題號，方便核對。
 
 | 主題 | 題數 | 原檔題號 |
 | --- | ---: | --- |
@@ -89,21 +89,21 @@ window.CJG_CONFIG = {
   website: 'https://你的正式官網網址/',
   email: '你的正式信箱@你的網域',
   socials: {
-    Facebook: 'https://你的正式連結/',
-    Instagram: null,
-    X: null,
-    LinkedIn: null,
+    Facebook: 'https://www.facebook.com/profile.php?id=61597504975128',
+    Instagram: 'https://www.instagram.com/capitaljoltglobal/',
+    X: 'https://x.com/CJG_Official_',
+    LinkedIn: 'https://www.linkedin.com/company/capital-jolt-global-cjg/',
     YouTube: null,
     Quora: null
   },
-  address: '1 Vanderbilt Avenue, New York, NY 10017, USA',
-  map: 'https://www.google.com/maps/search/?api=1&query=1%20Vanderbilt%20Avenue%2C%20New%20York%2C%20NY%2010017%2C%20USA'
+  address: '909 Bannock St, Unit 203, Denver, CO 80204, USA',
+  map: 'https://www.google.com/maps/search/?api=1&query=909%20Bannock%20St%2C%20Unit%20203%2C%20Denver%2C%20CO%2080204%2C%20USA'
 };
 ```
 
 電子郵件欄只填地址，不用加入 `mailto:`。尚未取得正式網址的項目維持 `null`，點擊會顯示待更新提示。沒有導向同名帳號或假冒真實社群。地址已可直接開啟 Google 地圖。
 
-聯絡表單目前提供整理與複製內容，不會真的寄信，也不會把資料存入後端。待正式連結齊備時，還需同步更新頁尾及聯絡頁「尚待更新」的文字；日後可直接交由我統一替換。若要加入寄信服務，須另外設定真實的表單接收端。
+聯絡表單目前提供整理與複製內容，不會真的寄信，也不會把資料存入後端。四個已提供的社群連結及其說明已更新；其他正式連結齊備時，仍需同步更新頁尾及聯絡頁對應的待更新文字；日後可直接交由我統一替換。若要加入寄信服務，須另外設定真實的表單接收端。
 
 ## SEO
 
@@ -125,7 +125,7 @@ window.CJG_CONFIG = {
 
 ## 原始資料與後續維護
 
-`originals/` 保留你上傳的五份 Word 檔及原始 FAQ，方便對照。`company-materials.html` 收錄公司文件完整內容及原始表格；中文人名「郑」與「納斯達克」在前台統一為「鄭」與「那斯達克」。原始檔不修改。
+`originals/` 保留你上傳的五份 Word 檔及原始 FAQ，方便對照。`company-materials.html` 收錄公司文件完整內容及原始表格；中文人名「郑」與「納斯達克」在前台統一為「鄭」與「那斯達克」。本次已依使用者確認的總部所在地，同步更正本交付中 Word 與 FAQ 副本的地址敘述；原先上傳的來源檔案不變。
 
 原始企業文件中的資產規模、SEC 申報、上市計畫、外部機構活動、獎勵及第三方監督等敘述，保留為企業提供的內容，未做獨立查核。企業計畫與已完成事項在整理文章中分開說明。
 
@@ -159,3 +159,24 @@ window.CJG_CONFIG = {
 `image` 用於完整比例的縮圖及放大檢視，不會裁掉直式文件。`file` 可填 PDF 或完整原件；只提供 PDF 時，視窗會提供開啟原件入口。`officialUrl` 填正式查證網址，沒有時保持 null。未提供的欄位維持 null，前台顯示「待提供」。上傳檔案後顯示「文件已提供」，不會自動宣稱主管機關認可或查核完成。此證書設定與既有企業圖片分開管理，原 19 張圖片的檔名不變。
 
 正式文件補齊後，也應將 trust.html 的待補說明與靜態欄位同步改為實際資訊，供關閉 JavaScript 的訪客閱讀。
+
+## 總部地址更新（2026年12月30日）
+
+總部：美國科羅拉多州丹佛市。
+
+完整地址：909 Bannock St, Unit 203, Denver, CO 80204, USA
+
+本次同步更新全站頁首文案、頁尾、關於、聯絡、FAQ、文章、企業資料、SEO 描述、Open Graph、Twitter metadata、Organization／PostalAddress 結構化資料、地圖連結、JavaScript 設定、JSON 內容備份及封裝內來源資料副本。可使用此完整壓縮包覆蓋既有網站檔案。原有 19 張圖片引用與證書展示欄位維持原規劃。
+
+## 官方社群更新（2027年1月1日）
+
+四個已提供的官方社群加入聯絡頁與全站頁尾，並同步寫入 Organization.sameAs。HTML 直接使用實際網址，停用 JavaScript 仍可點擊。
+
+- Instagram：https://www.instagram.com/capitaljoltglobal/
+- X：https://x.com/CJG_Official_
+- LinkedIn：https://www.linkedin.com/company/capital-jolt-global-cjg/
+- Facebook：https://www.facebook.com/profile.php?id=61597504975128
+
+圖示已包含於 assets/images/social/，無須另外上傳。分別為 instagram.webp、x.webp、linkedin.webp、facebook.webp，均為你提供的原圖，僅以 CSS 控制顯示大小，沒有修改或重畫圖示。
+
+已移除城市出發的宣傳表述，統一改為全球視野及市場連結；地址仍使用 909 Bannock St, Unit 203, Denver, CO 80204, USA。官網、電子郵件、YouTube 與 Quora 仍保留待更新位置。

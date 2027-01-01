@@ -2,7 +2,7 @@
 window.CJG_CONFIG = {
   website: null,
   email: null,
-  socials: { Facebook: null, Instagram: null, X: null, LinkedIn: null, YouTube: null, Quora: null },
-  address: '1 Vanderbilt Avenue, New York, NY 10017, USA',
-  map: 'https://www.google.com/maps/search/?api=1&query=1%20Vanderbilt%20Avenue%2C%20New%20York%2C%20NY%2010017%2C%20USA'
+  socials: { Facebook: "https://www.facebook.com/profile.php?id=61597504975128", Instagram: "https://www.instagram.com/capitaljoltglobal/", X: "https://x.com/CJG_Official_", LinkedIn: "https://www.linkedin.com/company/capital-jolt-global-cjg/", YouTube: null, Quora: null },
+  address: '909 Bannock St, Unit 203, Denver, CO 80204, USA',
+  map: 'https://www.google.com/maps/search/?api=1&query=909%20Bannock%20St%2C%20Unit%20203%2C%20Denver%2C%20CO%2080204%2C%20USA'
 };
